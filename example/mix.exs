@@ -45,7 +45,7 @@ defmodule Example.MixProject do
       {:nerves, "~> 1.13", runtime: false},
       {:shoehorn, "~> 0.9"},
       {:ring_logger, "~> 0.11"},
-      {:toolshed, "~> 0.4"},
+      {:toolshed, "~> 0.5"},
 
       # Networking + remote access. nerves_pack pulls in vintage_net,
       # vintage_net_ethernet, vintage_net_wifi, nerves_ssh, mdns_lite and
